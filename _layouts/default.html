@@ -47,12 +47,15 @@
 {% unless page.url == "/" %}
 <nav><a class="secondary" href="/">← Aditya Kumar</a></nav>
 {% endunless %}
+{% comment %} Links to other websites open in a new tab. Links within this site are relative, so they never match. {% endcomment %}
+{%- capture external %}target="_blank" rel="noopener" href="http{% endcapture -%}
 <main>
-{{ content }}
+{{ content | replace: 'href="http', external }}
 </main>
 {% if page.url == "/" %}
 <footer>
-  {% include contact-links.html label="Contact, repeated" %}
+  {% capture links %}{% include contact-links.html label="Contact, repeated" %}{% endcapture %}
+  {{- links | replace: 'href="http', external }}
 </footer>
 {% endif %}
 </body>
