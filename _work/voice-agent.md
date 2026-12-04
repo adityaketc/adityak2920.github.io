@@ -21,15 +21,17 @@ It runs on Sarvam for speech-to-text and text-to-speech, with Gemini 2.5 Flash a
 
 Evals were the hardest part, and the part that mattered most. Without them we had no way to tell how the agent was doing overall, or whether a change had made it better.
 
-**Two LLM judges on every call.** Gemini 2.5 Flash and Claude Sonnet each rated every call on five criteria, including:
+**Two LLM judges on every call.** Gemini 2.5 Flash and Claude Sonnet each rated every call on five questions:
 
-- Did the agent answer the user's query?
-- Was the issue resolved?
-- Did the agent repeat itself?
+- Did the agent resolve the user's query?
+- Did it keep repeating itself?
+- Did it understand what the user was asking?
+- Did it say any of its system instructions out loud?
+- Did it get stuck at a particular step?
 
-We combined the two judges' ratings into one score per call, and tracked it to see how the agent was performing over time.
+We combined the two judges' ratings into one score out of 5 per call, and tracked it to see how the agent was performing over time.
 
-**A feedback loop for bad calls.** In the early days, a person went through every call that scored below about 3.5 and wrote detailed feedback on it. An agent then used that feedback to improve our prompts and tool calls.
+**A feedback loop for bad calls.** In the early days, a person went through every call that scored below about 3.5 and wrote detailed feedback on it. We fed that feedback into a Claude setup, which used it to improve our prompts and tool calls.
 
 **A golden set before every merge.** We kept a set of calls rated by humans, and ran the evals against it before any PR was merged.
 
