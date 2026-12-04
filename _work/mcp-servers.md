@@ -13,17 +13,29 @@ A sale is a lot of small changes that all have to be right: new prices across pr
 
 ## What I built
 
-A suite of MCP servers that connected Claude to our databases, so product and ops could set up a sale by asking for it. For a price change or a coupon, people gave only the few details that were really needed, and the servers took care of the rest.
+A suite of MCP servers that connected Claude to our databases, so product and ops could set up a sale by asking for it. That covered pricing rules, discounts, coupons, images and more.
 
-**The checks lived in the servers.** Commerce has a lot of rules, such as whether a product is right for a particular coupon. The MCP servers ran those checks themselves, so nobody had to remember them.
+**It worked out what it could.** Taking a seller live in a sale used to mean getting the list of their products and adding each one. Claude and the servers now worked that out themselves. They used past work too: from the last ten coupons someone had made for a seller, say, Claude could suggest what the next one should be.
 
-**Claude wrote the text.** It came up with the descriptions for everything in the sale.
-
-**Gemini made the images.** We integrated the Gemini APIs directly into the MCP servers, so nobody had to make coupon images separately.
+**It made the content.** Claude wrote the descriptions. For images, we integrated the Gemini APIs directly into the servers.
 
 The servers weren't only for sales. Non-engineers also used them to query the database, trigger actions, and debug what went wrong.
 
-{% comment %}[WHICH SERVERS, AND HOW YOU KEPT IT SAFE: permissions, read-only versus write, what people were not allowed to do]{% endcomment %}
+## How we kept it safe
+
+These servers changed real prices and coupons, so nothing was created in one click. It always took three steps:
+
+1. Claude asked for the required details, the ones it shouldn't guess
+2. It showed the parameters it was going to use, including any it had assumed
+3. It went ahead only once the person said yes
+
+**The same permissions as our dashboards.** I already owned the access control behind the internal dashboards where teams set up sales and took sellers live. The MCP servers used the same one, so someone who wasn't allowed to update a coupon got an error from the server.
+
+**Checks at three levels.** Some ran in the MCP servers, such as whether a product was right for a particular coupon. Some ran in the backend. And Claude itself caught things like a missing field or a margin that looked wrong.
+
+**Servers that kept up with the code.** If an engineer made a new coupon field required, an out-of-date MCP server would keep trying to create coupons without it. So we added a Markdown file to every codebase, which made sure that a change to the coupon code, say, was carried over to the MCP server code too.
+
+We spent about a month fine-tuning all of this to avoid mistakes.
 
 ## What happened
 
