@@ -2,7 +2,7 @@
 title: MCP servers that take a sale live in under an hour
 description: A suite of MCP servers that let product and ops teams set up prices, discounts and coupons through Claude, and cut taking a sale live from two to three days to under an hour.
 company: Kirana Club
-year: # fill in, e.g. 2025
+year: 2026
 ---
 
 ## The problem

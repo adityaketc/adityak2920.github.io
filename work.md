@@ -13,7 +13,7 @@ redirect_from:
 
 <section markdown="1">
 
-{% include company.html name="Salesforce" dates="Oct 2026 — now" role="Senior Member of Technical Staff" %}
+{% include company.html name='<a href="https://www.salesforce.com/in/">Salesforce</a>' dates="Oct 2026 — now" role="Senior Member of Technical Staff" %}
 
 I work on Marketing Data Studio, a Marketing Cloud tool that lets marketers prepare customer data for downstream communications. They build multi-step automations that run on a schedule or fire in real time.
 
@@ -21,7 +21,7 @@ I work on Marketing Data Studio, a Marketing Cloud tool that lets marketers prep
 
 <section markdown="1">
 
-{% include company.html name="Kirana Club, now part of Meesho" dates="Jan 2023 — Oct 2026" role="First engineer" %}
+{% include company.html name='<a href="https://kirana.club/">Kirana Club</a>, now part of <a href="https://www.meesho.com/">Meesho</a>' dates="Jan 2023 — Oct 2026" role="First engineer" %}
 
 A social commerce app. It grew to 10M+ downloads and 1.5M+ monthly active users while I was there, and I had a hand in most of what ran underneath it.
 

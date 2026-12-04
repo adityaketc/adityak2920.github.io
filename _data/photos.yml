@@ -1,5 +1,6 @@
 # Photos for /photos/. Files live in assets/photos/. The page shuffles them on every visit,
 # so the order here only matters to visitors without JavaScript.
+# "avif" is a much smaller copy of a moving photo, for browsers that support it.
 # "still" is shown instead of a moving photo to visitors who prefer reduced motion.
 
 - file: kayak.webp
@@ -16,18 +17,21 @@
   alt: A group on a rocky hilltop, one of them waving an Indian flag
   width: 736
   height: 552
+  avif: flag.avif
   still: flag-still.webp
 
 - file: mountains.webp
   alt: Holding a steel cup, with misty mountains behind
   width: 736
   height: 982
+  avif: mountains.avif
   still: mountains-still.webp
 
 - file: grass.webp
   alt: Friends sitting in a row on the grass, seen from ground level
   width: 736
   height: 552
+  avif: grass.avif
   still: grass-still.webp
 
 - file: forest.webp
@@ -39,6 +43,7 @@
   alt: Four people crouching over a game outdoors, with green hills behind
   width: 736
   height: 414
+  avif: game.avif
   still: game-still.webp
 
 - file: ridge.webp
@@ -50,6 +55,7 @@
   alt: Four friends wearing finisher medals after a Devils Circuit race
   width: 736
   height: 552
+  avif: medals.avif
   still: medals-still.webp
 
 - file: tree.webp
@@ -61,6 +67,7 @@
   alt: Two colleagues shaking hands and hugging in an office
   width: 736
   height: 414
+  avif: hug.avif
   still: hug-still.webp
 
 - file: garland.webp
@@ -72,4 +79,5 @@
   alt: Sitting on a bench while a crowd walks past
   width: 736
   height: 552
+  avif: bench.avif
   still: bench-still.webp

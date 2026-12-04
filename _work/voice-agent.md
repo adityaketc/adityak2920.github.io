@@ -2,7 +2,7 @@
 title: A voice agent that answers support calls in Hinglish
 description: A phone agent that resolves 90% of support tickets on the call, the evals behind it, and how its cost came down to about $0.016 a minute.
 company: Kirana Club
-year: # fill in, e.g. 2025
+year: 2026
 ---
 
 ## The problem

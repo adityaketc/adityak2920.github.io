@@ -1,5 +1,5 @@
 title: Aditya Kumar
-description: Software engineer in Bangalore. I build products end to end, from the backend to the interface on top of it, and lately the AI in the middle.
+description: Software engineer in Bangalore. I build products end to end, from the backend to the interface on top of it, and lately the AI agents in the middle.
 url: https://www.hiaditya.com
 baseurl: ""
 repository: adityaketc/adityak2920.github.io
@@ -53,4 +53,5 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - README.md
+  - tools
   - vendor

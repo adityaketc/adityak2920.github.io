@@ -2,7 +2,7 @@
 title: Replacing the Google Maps API with our own geocoder
 description: A reverse geocoding service on open-source map data that answers in under 30ms, with no external API.
 company: Kirana Club
-year: # fill in, e.g. 2025
+year: 2024
 ---
 
 ## The problem

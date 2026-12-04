@@ -15,9 +15,9 @@ redirect_from:
 
 {% include contact-links.html label="Contact" %}
 
-I build products end to end: the backend, the interface on top of it, and lately the AI in the middle. Right now I'm at Salesforce, working on Marketing Data Studio.
+I build products end to end: the backend, the interface on top of it, and lately the AI agents in the middle. Right now I'm at Salesforce, working on Marketing Data Studio.
 
-Before this I was the first engineer at Kirana Club, a social commerce app that grew to 10M+ downloads and was acquired by Meesho. Earlier, at Retail Pulse, I trained vision models that recognise retail products from images.
+Before this I was the first engineer at [Kirana Club](https://kirana.club/), a social commerce app that grew to 10M+ downloads and was acquired by Meesho. Earlier, at Retail Pulse, I trained vision models that recognise retail products from images.
 
 A few things I've built:
 
@@ -29,6 +29,6 @@ A few things I've built:
 
 [Everything I've worked on, company by company →](/work/){: .strong}
 
-I've contributed to OpenCV, and once wrote about [self-supervised learning](/posts/2019/08/selfsupervised/).
+I've contributed to OpenCV.
 
 I grew up in Delhi and have been in Bangalore for the last six years. [Some photos from along the way →](/photos/)
