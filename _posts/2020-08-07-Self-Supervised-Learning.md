@@ -2,6 +2,9 @@
 title: 'Self Supervised Learning'
 date: 2020-08-07
 permalink: /posts/2019/08/selfsupervised/
+redirect_from:
+  - /blogs/
+  - /wordpress/blog-posts/
 tags:
   - self-supervised
   - unsupervised

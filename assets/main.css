@@ -1,0 +1,160 @@
+/* One size, one column. Hierarchy comes from weight and colour only. */
+
+:root {
+  color-scheme: dark;
+  --background: #0a0a0c;
+  --text: #c4c4cb;
+  --heading: #ffffff;
+  --secondary: #9a9aa3;
+  --link: #ececef;
+  --underline: #55555e;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  max-width: calc(560px + 48px); /* 560px column plus side padding */
+  margin: 0 auto;
+  padding: 96px 24px;
+  color: var(--text);
+  font: 400 17px/1.7 "IBM Plex Sans", system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+
+/* Blocks sit 28px apart. A heading belongs to whatever follows it. */
+
+p,
+ul,
+ol,
+header,
+body > nav {
+  margin: 0 0 28px;
+}
+
+h1,
+h2,
+h3,
+strong {
+  color: var(--heading);
+  font-size: inherit;
+  font-weight: 500;
+}
+
+h1,
+h2,
+h3,
+header p {
+  margin: 0;
+}
+
+main > :last-child,
+section > :last-child {
+  margin-bottom: 0;
+}
+
+ul,
+ol {
+  padding-left: 20px;
+}
+
+li + li,
+h2 + ul,
+h3 + ul {
+  margin-top: 8px;
+}
+
+li > p {
+  margin: 0;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: var(--underline);
+  text-underline-offset: 4px;
+}
+
+a.secondary,
+.secondary {
+  color: var(--secondary);
+}
+
+a.strong {
+  color: var(--heading);
+}
+
+a:hover {
+  color: var(--heading);
+  text-decoration-color: var(--link);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 4px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+p > img {
+  margin: 28px 0;
+}
+
+/* Home */
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.photo {
+  flex: none;
+  width: 52px;
+  height: 52px;
+  border: 1px solid #2e2e35;
+  border-radius: 50%;
+  background: #1c1c21;
+  object-fit: cover;
+}
+
+footer {
+  margin-top: 28px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+
+/* Work */
+
+section + section {
+  margin-top: 64px;
+}
+
+.company {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: 24px;
+}
+
+h3.group {
+  color: var(--secondary);
+  font-weight: 400;
+}
