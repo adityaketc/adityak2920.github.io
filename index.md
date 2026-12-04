@@ -9,7 +9,7 @@ redirect_from:
   <img class="photo" src="/assets/me.jpg" width="52" height="52" alt="">
   <div>
     <h1>Aditya Kumar</h1>
-    <p class="secondary">Product engineer, Bangalore</p>
+    <p class="secondary">Software engineer, Bangalore</p>
   </div>
 </header>
 
