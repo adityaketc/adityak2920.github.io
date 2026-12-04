@@ -13,6 +13,8 @@ redirect_from:
   </div>
 </header>
 
+{% include contact-links.html label="Contact" %}
+
 I build products end to end: the backend, the interface on top of it, and lately the AI in the middle. Right now I'm at Salesforce, working on Marketing Data Studio.
 
 Before this I was the first engineer at Kirana Club, a social commerce app that grew to 10M+ downloads and was acquired by Meesho. Earlier, at Retail Pulse, I trained vision models that recognise retail products from images.

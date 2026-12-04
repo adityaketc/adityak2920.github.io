@@ -47,13 +47,7 @@
 </main>
 {% if page.url == "/" %}
 <footer>
-  <nav class="links" aria-label="Contact and profiles">
-    <a href="mailto:{{ site.author.email }}">Email</a>
-    <a href="{{ site.links.linkedin }}">LinkedIn</a>
-    <a href="{{ site.links.github }}">GitHub</a>
-    <a href="{{ site.links.x }}">X</a>
-    <a href="{{ site.links.resume }}">Résumé</a>
-  </nav>
+  {% include contact-links.html label="Contact, repeated" %}
 </footer>
 {% endif %}
 </body>

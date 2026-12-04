@@ -208,6 +208,7 @@ p > img {
   display: flex;
   align-items: center;
   gap: 16px;
+  margin-bottom: 24px;
 }
 
 .photo {
@@ -228,6 +229,17 @@ footer {
   display: flex;
   flex-wrap: wrap;
   gap: 0 24px;
+}
+
+.intro + .links {
+  margin-bottom: 48px;
+}
+
+/* Keeps all five links on one line on phones */
+@media (max-width: 480px) {
+  .links {
+    column-gap: 16px;
+  }
 }
 
 /* Work */
