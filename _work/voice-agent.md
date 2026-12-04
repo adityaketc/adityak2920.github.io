@@ -7,7 +7,9 @@ year: # fill in, e.g. 2025
 
 ## The problem
 
-Support tickets took hours to resolve.{% comment %} [WHAT SUPPORT LOOKED LIKE BEFORE: team size, call volume, why it couldn't keep up]{% endcomment %}
+Kirana Club's users are in India's tier 2 and tier 3 cities. Making them find their way through an app's screens just to raise a support ticket was fundamentally wrong for them. And once they had raised one, they waited a long time for a human agent to answer, so tickets took hours to resolve.
+
+Support after an order has to be as smooth as possible. For our users, the best way to do that turned out to be voice.
 
 ## What I built
 
