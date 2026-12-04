@@ -10,7 +10,6 @@
   --link: #ececef;
   --underline: #55555e;
   --surface: #1c1c21;
-  --thumb: #2e2e35;
   --border: #2e2e35;
 }
 
@@ -23,7 +22,6 @@
   --link: #1c1c21;
   --underline: #b0b0b9;
   --surface: #ececef;
-  --thumb: #e6e6ea;
   --border: #d9d9de;
 }
 
@@ -138,7 +136,8 @@ p > img {
   margin: 28px 0;
 }
 
-/* Light and dark switch, level with the first line of every page */
+/* Light and dark switch, level with the first line of every page.
+   Shows the theme you would switch to: a sun in dark, a moon in light. */
 
 .theme {
   position: absolute;
@@ -146,66 +145,40 @@ p > img {
   right: 24px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  width: 56px;
-  height: 30px;
-  padding: 0 6px;
-  border: 1px solid var(--border);
-  border-radius: 15px;
+  width: 20px;
+  height: 29px; /* one line of text */
+  padding: 0;
+  border: 0;
   background: none;
   color: var(--secondary);
   cursor: pointer;
 }
 
-.theme[hidden] {
+.theme[hidden],
+[data-theme="dark"] .moon,
+[data-theme="light"] .sun {
   display: none;
 }
 
-/* The thumb sits behind the current theme's symbol: sun on the left, moon on the right. */
-.theme::before {
-  content: "";
-  position: absolute;
-  top: 2px;
-  left: 2px;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--thumb);
-  transform: translateX(26px);
-}
-
-/* Larger touch area than the pill itself */
+/* Larger touch area than the symbol itself */
 .theme::after {
   content: "";
   position: absolute;
-  inset: -8px;
+  inset: -8px -12px;
 }
 
-[data-theme="light"] .theme::before {
-  transform: none;
-}
-
-.theme svg {
-  position: relative;
-  width: 16px;
-  height: 16px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.theme:hover,
-[data-theme="dark"] .moon,
-[data-theme="light"] .sun {
+.theme:hover {
   color: var(--heading);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .theme::before {
-    transition: transform 0.15s ease;
-  }
+.theme svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 /* Home */
