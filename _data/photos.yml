@@ -2,11 +2,6 @@
 # so the order here only matters to visitors without JavaScript.
 # "still" is shown instead of a moving photo to visitors who prefer reduced motion.
 
-- file: palace.webp
-  alt: Two people arm in arm outside a domed palace in evening light
-  width: 900
-  height: 1200
-
 - file: kayak.webp
   alt: Kayaking on calm water beside a line of palm trees
   width: 1200
