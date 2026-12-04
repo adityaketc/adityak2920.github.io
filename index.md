@@ -22,12 +22,9 @@ A few things I've built:
 - [A voice agent](/work/voice-agent/) that answers support calls in Hinglish and resolves 90% of them without a human
 - [MCP servers](/work/mcp-servers/) that let non-engineers query data and take a sale live in under an hour
 - [A geocoding service](/work/geocoding/) that replaced the Google Maps API and answers in under 30ms
-- The backend and seller dashboard for a commerce app with 200K+ daily users
 - An analytics cluster on ClickHouse taking 200M+ events a day
 - A recognition pipeline covering 25K+ SKUs, trained on 15M+ images
 
 [Everything I've worked on, company by company →](/work/){: .strong}
 
 I've contributed to OpenCV, and once wrote about [self-supervised learning](/posts/2019/08/selfsupervised/).
-
-I grew up in Delhi.{% comment %} [ONE LINE ABOUT YOU OUTSIDE WORK]{% endcomment %}
