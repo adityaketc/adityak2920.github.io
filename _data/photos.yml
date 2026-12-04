@@ -1,0 +1,90 @@
+# Photos for /photos/. Files live in assets/photos/. The page shuffles them on every visit,
+# so the order here only matters to visitors without JavaScript.
+# "still" is shown instead of a moving photo to visitors who prefer reduced motion.
+
+- file: palace.webp
+  alt: Two people arm in arm outside a domed palace in evening light
+  width: 900
+  height: 1200
+
+- file: kayak.webp
+  alt: Kayaking on calm water beside a line of palm trees
+  width: 1200
+  height: 900
+
+- file: sea.webp
+  alt: Two friends smiling at the edge of the sea
+  width: 900
+  height: 1200
+
+- file: flag.webp
+  alt: A group on a rocky hilltop, one of them waving an Indian flag
+  width: 736
+  height: 552
+  still: flag-still.webp
+
+- file: mountains.webp
+  alt: Holding a steel cup, with misty mountains behind
+  width: 736
+  height: 982
+  still: mountains-still.webp
+
+- file: grass.webp
+  alt: Friends sitting in a row on the grass, seen from ground level
+  width: 736
+  height: 552
+  still: grass-still.webp
+
+- file: forest.webp
+  alt: Two hikers on a rocky path through a misty forest
+  width: 900
+  height: 1200
+
+- file: game.webp
+  alt: Four people crouching over a game outdoors, with green hills behind
+  width: 736
+  height: 414
+  still: game-still.webp
+
+- file: ridge.webp
+  alt: Nine people striking the same pose on a ridge under heavy clouds
+  width: 1200
+  height: 900
+
+- file: stone-hall.webp
+  alt: Standing inside an old stone hall with arched walls
+  width: 900
+  height: 1200
+
+- file: medals.webp
+  alt: Four friends wearing finisher medals after a Devils Circuit race
+  width: 736
+  height: 552
+  still: medals-still.webp
+
+- file: tree.webp
+  alt: Leaning inside the loop of a huge curved tree trunk
+  width: 800
+  height: 1200
+
+- file: hug.webp
+  alt: Two colleagues shaking hands and hugging in an office
+  width: 736
+  height: 414
+  still: hug-still.webp
+
+- file: garland.webp
+  alt: On the phone in an office, wearing a thick yellow flower garland
+  width: 900
+  height: 1200
+
+- file: bench.webp
+  alt: Sitting on a bench while a crowd walks past
+  width: 736
+  height: 552
+  still: bench-still.webp
+
+- file: banknotes.webp
+  alt: Wearing a garland of banknotes and a T-shirt covered in messages
+  width: 900
+  height: 1200

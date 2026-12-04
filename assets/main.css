@@ -238,3 +238,24 @@ h3.group {
   color: var(--secondary);
   font-weight: 400;
 }
+
+/* Photos */
+
+body.wide {
+  max-width: calc(760px + 48px);
+}
+
+.photos {
+  columns: 2 280px;
+  column-gap: 24px;
+}
+
+.photos picture {
+  display: block;
+  margin-bottom: 24px;
+  break-inside: avoid;
+}
+
+.photos img {
+  width: 100%;
+}

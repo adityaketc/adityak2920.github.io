@@ -30,3 +30,5 @@ A few things I've built:
 [Everything I've worked on, company by company →](/work/){: .strong}
 
 I've contributed to OpenCV, and once wrote about [self-supervised learning](/posts/2019/08/selfsupervised/).
+
+I grew up in Delhi and have been in Bangalore for the last six years. [Some photos from along the way →](/photos/)

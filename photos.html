@@ -1,0 +1,39 @@
+---
+title: Photos
+description: Places I've been, and the people I've grown older with.
+permalink: /photos/
+wide: true
+---
+<header>
+  <h1>Photos</h1>
+  <p class="secondary">Places I’ve been, and the people I’ve grown older with.</p>
+</header>
+
+<div class="photos">
+{%- for photo in site.data.photos %}
+  <picture>
+    {%- if photo.still %}
+    <source media="(prefers-reduced-motion: reduce)" srcset="/assets/photos/{{ photo.still }}">
+    {%- endif %}
+    <img src="/assets/photos/{{ photo.file }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy">
+  </picture>
+{%- endfor %}
+</div>
+
+<script>
+  // A new random order on every visit. Runs before the photos are drawn, so nothing moves.
+  (function () {
+    var collage = document.querySelector(".photos");
+    var photos = Array.from(collage.children);
+    for (var i = photos.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var swap = photos[i];
+      photos[i] = photos[j];
+      photos[j] = swap;
+    }
+    photos.forEach(function (photo, index) {
+      if (index < 2) photo.querySelector("img").loading = "eager";
+      collage.appendChild(photo);
+    });
+  })();
+</script>
