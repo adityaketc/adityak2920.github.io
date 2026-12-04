@@ -9,7 +9,7 @@
   --link: #ececef;
   --underline: #55555e;
   --surface: #1c1c21;
-  --thumb: #3a3a43;
+  --thumb: #2e2e35;
   --border: #2e2e35;
 }
 
@@ -22,7 +22,7 @@
   --link: #1c1c21;
   --underline: #b0b0b9;
   --surface: #ececef;
-  --thumb: #ffffff;
+  --thumb: #e6e6ea;
   --border: #d9d9de;
 }
 
@@ -145,7 +145,7 @@ p > img {
   padding: 0 6px;
   border: 1px solid var(--border);
   border-radius: 15px;
-  background: var(--surface);
+  background: none;
   color: var(--secondary);
   cursor: pointer;
 }
@@ -176,7 +176,6 @@ p > img {
 
 [data-theme="light"] .theme::before {
   transform: none;
-  box-shadow: 0 0 0 1px var(--border);
 }
 
 .theme svg {
