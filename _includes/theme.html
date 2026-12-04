@@ -1,0 +1,26 @@
+<meta name="theme-color" content="#0a0a0c">
+<script>
+  // Dark unless the visitor has chosen light. Runs in <head> so the page never flashes the wrong theme.
+  function applyTheme(theme) {
+    var light = theme === "light";
+    document.documentElement.dataset.theme = light ? "light" : "dark";
+    document.querySelector('meta[name="theme-color"]').content = light ? "#ffffff" : "#0a0a0c";
+    var button = document.querySelector(".theme");
+    if (button) {
+      button.textContent = light ? "Dark" : "Light";
+      button.setAttribute("aria-label", "Switch to " + (light ? "dark" : "light") + " mode");
+      button.hidden = false;
+    }
+  }
+  function savedTheme() {
+    try { return localStorage.getItem("theme"); } catch (e) { return null; }
+  }
+  function toggleTheme() {
+    var next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+    try { localStorage.setItem("theme", next); } catch (e) {}
+    applyTheme(next);
+  }
+  applyTheme(savedTheme());
+  // Pages restored by the back button keep their old state, so check again.
+  addEventListener("pageshow", function (event) { if (event.persisted) applyTheme(savedTheme()); });
+</script>

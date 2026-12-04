@@ -8,6 +8,20 @@
   --secondary: #9a9aa3;
   --link: #ececef;
   --underline: #55555e;
+  --photo: #1c1c21;
+  --photo-border: #2e2e35;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --background: #ffffff;
+  --text: #3f3f47;
+  --heading: #0a0a0c;
+  --secondary: #6a6a74;
+  --link: #1c1c21;
+  --underline: #b0b0b9;
+  --photo: #ececef;
+  --photo-border: #d9d9de;
 }
 
 *,
@@ -23,6 +37,7 @@ html {
 }
 
 body {
+  position: relative;
   max-width: calc(560px + 48px); /* 560px column plus side padding */
   margin: 0 auto;
   padding: 96px 24px;
@@ -98,7 +113,8 @@ a:hover {
   text-decoration-color: var(--link);
 }
 
-a:focus-visible {
+a:focus-visible,
+.theme:focus-visible {
   outline: 2px solid var(--link);
   outline-offset: 4px;
 }
@@ -113,6 +129,24 @@ p > img {
   margin: 28px 0;
 }
 
+/* Light and dark switch, in the space above the column */
+
+.theme {
+  position: absolute;
+  top: 24px;
+  right: 12px; /* 24px page padding less its own padding, so the text lines up */
+  padding: 8px 12px;
+  border: 0;
+  background: none;
+  color: var(--secondary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.theme:hover {
+  color: var(--heading);
+}
+
 /* Home */
 
 .intro {
@@ -125,9 +159,9 @@ p > img {
   flex: none;
   width: 52px;
   height: 52px;
-  border: 1px solid #2e2e35;
+  border: 1px solid var(--photo-border);
   border-radius: 50%;
-  background: #1c1c21;
+  background: var(--photo);
   object-fit: cover;
 }
 

@@ -11,7 +11,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ title | escape }}</title>
   <meta name="description" content="{{ description | escape }}">
-  <meta name="theme-color" content="#0a0a0c">
+  {% include theme.html %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
 
   <meta property="og:site_name" content="{{ site.title | escape }}">
@@ -34,6 +34,8 @@
   <link rel="stylesheet" href="/assets/main.css?v={{ site.time | date: '%s' }}">
 </head>
 <body>
+<button class="theme" type="button" onclick="toggleTheme()" hidden>Light</button>
+<script>applyTheme(document.documentElement.dataset.theme);</script>
 {% unless page.url == "/" %}
 <nav><a class="secondary" href="/">← Aditya Kumar</a></nav>
 {% endunless %}

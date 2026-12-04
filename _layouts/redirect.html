@@ -6,7 +6,7 @@
   <title>Page moved</title>
   <meta http-equiv="refresh" content="0; url={{ page.redirect.to }}">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0a0a0c">
+  {% include theme.html %}
   <link rel="canonical" href="{{ page.redirect.to }}">
   <link rel="stylesheet" href="/assets/main.css?v={{ site.time | date: '%s' }}">
 </head>
