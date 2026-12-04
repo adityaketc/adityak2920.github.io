@@ -8,8 +8,9 @@
   --secondary: #9a9aa3;
   --link: #ececef;
   --underline: #55555e;
-  --photo: #1c1c21;
-  --photo-border: #2e2e35;
+  --surface: #1c1c21;
+  --thumb: #3a3a43;
+  --border: #2e2e35;
 }
 
 :root[data-theme="light"] {
@@ -20,8 +21,9 @@
   --secondary: #6a6a74;
   --link: #1c1c21;
   --underline: #b0b0b9;
-  --photo: #ececef;
-  --photo-border: #d9d9de;
+  --surface: #ececef;
+  --thumb: #ffffff;
+  --border: #d9d9de;
 }
 
 *,
@@ -133,18 +135,71 @@ p > img {
 
 .theme {
   position: absolute;
-  top: 24px;
-  right: 12px; /* 24px page padding less its own padding, so the text lines up */
-  padding: 8px 12px;
-  border: 0;
-  background: none;
+  top: 32px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 56px;
+  height: 30px;
+  padding: 0 6px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: var(--surface);
   color: var(--secondary);
-  font: inherit;
   cursor: pointer;
 }
 
-.theme:hover {
+.theme[hidden] {
+  display: none;
+}
+
+/* The thumb sits behind the current theme's symbol: sun on the left, moon on the right. */
+.theme::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--thumb);
+  transform: translateX(26px);
+}
+
+/* Larger touch area than the pill itself */
+.theme::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+}
+
+[data-theme="light"] .theme::before {
+  transform: none;
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+.theme svg {
+  position: relative;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.theme:hover,
+[data-theme="dark"] .moon,
+[data-theme="light"] .sun {
   color: var(--heading);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .theme::before {
+    transition: transform 0.15s ease;
+  }
 }
 
 /* Home */
@@ -159,9 +214,9 @@ p > img {
   flex: none;
   width: 52px;
   height: 52px;
-  border: 1px solid var(--photo-border);
+  border: 1px solid var(--border);
   border-radius: 50%;
-  background: var(--photo);
+  background: var(--surface);
   object-fit: cover;
 }
 

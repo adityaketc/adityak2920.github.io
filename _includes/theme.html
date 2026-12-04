@@ -7,7 +7,6 @@
     document.querySelector('meta[name="theme-color"]').content = light ? "#ffffff" : "#0a0a0c";
     var button = document.querySelector(".theme");
     if (button) {
-      button.textContent = light ? "Dark" : "Light";
       button.setAttribute("aria-label", "Switch to " + (light ? "dark" : "light") + " mode");
       button.hidden = false;
     }
